@@ -10,9 +10,6 @@ Tasks are stored in your browser using localStorage.
 - Data persists after page reload
 - Responsive design
 
-## Demo
-[Live Demo](https://meenakshi31-04.github.io/to-do-list/)
-
 ## How to Use
 1. Clone the repository
 #bash
