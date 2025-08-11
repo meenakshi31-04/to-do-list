@@ -11,12 +11,12 @@ Tasks are stored in your browser using localStorage.
 - Responsive design
 
 ## Demo
-[Live Demo](https://meenakshi31-04.github.io/todo-list/)
+[Live Demo](https://meenakshi31-04.github.io/to-do-list/)
 
 ## How to Use
 1. Clone the repository
 #bash
-git clone https://github.com/meenakshi31-04/todo-list.git
+git clone https://github.com/meenakshi31-04/to-do-list.git
 
 ## License
 
